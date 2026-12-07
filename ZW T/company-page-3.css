@@ -1,0 +1,84 @@
+/* Company cards: crisp, lightweight teal outline icons. */
+
+.company-card-icon {
+    display: block;
+    flex: none;
+    color: #4E7E88;
+    width: 32px;
+    height: 32px;
+    overflow: visible;
+}
+
+.company-icon-heading {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.company-icon-heading span {
+    min-width: 0;
+}
+
+.company-about-card .company-card-icon {
+    width: 34px;
+    height: 34px;
+}
+
+.company-why-grid {
+    position: absolute;
+    left: 366px;
+    top: 276px;
+    width: 1148px;
+    display: grid;
+    grid-template-columns: repeat(4,minmax(0,1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.company-why-card {
+    min-width: 0;
+    min-height: 206px;
+    background: #fff;
+    border: 1px solid #e3ecee;
+    border-radius: 26px;
+    padding: 21px 27px 23px;
+    color: #102d39;
+}
+
+.company-why-card .company-card-icon {
+    margin: 0 0 11px;
+    width: 32px;
+    height: 32px;
+}
+
+.company-why-card h3 {
+    font-size: 20px;
+    line-height: 1.25;
+    letter-spacing: -.35px;
+    margin: 0 0 8px;
+    font-weight: 700;
+}
+
+.company-why-card p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin: 0;
+    color: #526d78;
+}
+
+.company-why-grid[hidden] {
+    display: none !important;
+}
+
+@media(max-width:1000px) {
+    .company-why-grid {
+        display: none !important;
+    }
+    #mobile-panel-about .company-card-icon,#mobile-panel-why .company-card-icon {
+        width: 26px;
+        height: 26px;
+    }
+    #mobile-panel-about .company-icon-heading,#mobile-panel-why .company-icon-heading {
+        gap: 11px;
+    }
+}

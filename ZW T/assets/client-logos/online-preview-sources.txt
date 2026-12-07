@@ -1,0 +1,6 @@
+myipo.png: https://images.seeklogo.com/logo-png/28/1/myipo-logo-png_seeklogo-284486.png
+plus-berhad.png: https://upload.wikimedia.org/wikipedia/commons/6/65/PLUS_Expressways_Logo.svg
+keretapi-tanah-melayu-ktmb.png: https://upload.wikimedia.org/wikipedia/commons/0/0f/Keretapi_Tanah_Melayu_Berhad_Logo.svg
+dewan-bandaraya-kuala-lumpur-dbkl.png: https://upload.wikimedia.org/wikipedia/commons/0/09/DBKL_LOGO.svg
+dewan-bahasa-dan-pustaka-dbp.png: https://upload.wikimedia.org/wikipedia/commons/d/d9/Dewan_Bahasa_%26_Pustaka_Photologo.png
+Remote sources only; download blocked in build environment. Verify logo suitability before publication.

@@ -1,0 +1,56 @@
+.company-about-grid {
+    position: relative;
+    width: 100%;
+    padding: 44px 86px 60px;
+    display: grid;
+    grid-template-columns: 2.5fr 1fr 1fr;
+    gap: 24px;
+    background: #eff5f7;
+    align-items: stretch;
+}
+
+.company-about-card {
+    min-width: 0;
+    background: #fff;
+    border: 1px solid #d5e4e9;
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 8px 25px #15374308;
+    color: #102d39;
+}
+
+.company-about-card h2 {
+    font-size: 34px;
+    margin: 0 0 22px;
+    line-height: 1.15;
+}
+
+.company-about-card p,.company-about-card li {
+    font-size: 19px;
+    line-height: 1.55;
+    color: #526d78;
+    margin: 0 0 18px;
+}
+
+.company-about-card ul {
+    padding-left: 22px;
+    margin: 0;
+}
+
+.company-about-card p:last-child,.company-about-card li:last-child {
+    margin-bottom: 0;
+}
+
+@media(max-width:1000px) {
+    .company-about-grid {
+        display: none !important;
+    }
+}
+
+.company-expertise { position:relative; width:100%; padding:44px 86px 60px; background:#eff5f7; color:#102d39; }
+.company-expertise[hidden] { display:none !important; }
+.expertise-title { font-size:34px; margin:0 0 12px; }
+.expertise-intro { font-size:19px; color:#526d78; margin:0 0 28px; line-height:1.55; }
+.expertise-cards { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.expertise-mark { display:inline-flex; align-items:center; justify-content:center; min-width:64px; height:52px; padding:0 12px; border-radius:12px; background:#e6f2f5; color:#2f6878; font-weight:700; font-size:23px; margin-bottom:20px; }
+@media(max-width:1000px) { .company-expertise {display:none!important;} .expertise-cards {grid-template-columns:1fr; gap:16px;} .expertise-title {font-size:26px;} .expertise-intro {font-size:16px;} .expertise-card h2 {font-size:24px;} .expertise-card p,.expertise-card li {font-size:16px;} }

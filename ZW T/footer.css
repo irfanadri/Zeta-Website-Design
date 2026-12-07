@@ -1,0 +1,264 @@
+/* Shared live footer; the old artwork footer is clipped by site.js. */
+
+.zeta-footer {
+    background: #0a232f;
+    color: #a9c2cc;
+    font: 400 clamp(13px,.85vw,16px)/1.55 Arial,sans-serif;
+    padding: clamp(32px,3.6vw,66px) 0 0;
+    position: relative;
+    width: 100%;
+}
+
+.zeta-footer-inner {
+    width: 66%;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.zeta-footer-columns {
+    display: grid;
+    grid-template-columns: 1.45fr .94fr .9fr 1.13fr;
+    gap: clamp(18px,2.5vw,48px);
+    align-items: start;
+    padding-bottom: clamp(30px,3vw,54px);
+}
+
+.zeta-footer-columns> * {
+    min-width: 0;
+}
+
+.zeta-footer h2 {
+    font-size: inherit;
+    color: #e8f2f4;
+    line-height: 1.4;
+    font-weight: 700;
+    margin: 0 0 14px;
+}
+
+.zeta-footer p {
+    margin: 14px 0 0;
+}
+
+.zeta-footer a {
+    color: inherit;
+    text-decoration: none;
+    transition: color .18s;
+    overflow-wrap: anywhere;
+}
+
+.zeta-footer a:hover {
+    color: #aefbef;
+    text-decoration: underline;
+}
+
+.zeta-footer a:focus-visible {
+    outline: 2px solid #aefbef;
+    outline-offset: 3px;
+    border-radius: 2px;
+}
+
+.zeta-footer nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-items: flex-start;
+}
+
+.zeta-footer nav h2 {
+    margin-bottom: 8px;
+}
+
+.zeta-footer address {
+    font-style: normal;
+    overflow-wrap: anywhere;
+}
+
+.zeta-footer .zeta-footer-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #fff;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.zeta-footer-brand img {
+    width: clamp(32px,2.4vw,46px);
+    height: clamp(23px,1.7vw,34px);
+    object-fit: contain;
+}
+
+.zeta-footer-brand strong {
+    font-size: clamp(19px,1.35vw,26px);
+}
+
+.zeta-footer-bottom {
+    border-top: 1px solid #ffffff20;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    padding: clamp(19px,1.8vw,34px) 0;
+}
+
+.zeta-footer-bottom small {
+    font-size: .9em;
+}
+
+.zeta-footer-hours {
+    display: none;
+}
+
+@media(max-width:1200px) and (min-width:1001px) {
+    .zeta-footer-inner {
+        width: 78%;
+    }
+    .zeta-footer-columns {
+        gap: 20px;
+    }
+}
+
+@media(max-width:1000px) {
+    .zeta-footer {
+        padding: 30px 0 0;
+        font-size: 14px;
+    }
+    .zeta-footer-inner {
+        width: calc(100% - 40px);
+        max-width: 720px;
+    }
+    .zeta-footer-columns {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 26px 20px;
+    }
+    .zeta-footer-intro,.zeta-footer-columns>section:last-child {
+        grid-column: 1/-1;
+    }
+    .zeta-footer-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .zeta-footer-hours {
+        display: block;
+    }
+}
+
+@media(max-width:390px) {
+    .zeta-footer-inner {
+        width: calc(100% - 32px);
+    }
+    .zeta-footer-columns {
+        gap: 22px 15px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .zeta-footer a {
+        transition: none;
+    }
+}
+
+@media(min-width:1001px) {
+    .zeta-footer-columns {
+        grid-template-columns: 1.45fr 1fr 1fr;
+        gap: clamp(32px,5vw,96px);
+    }
+    .zeta-footer-intro p {
+        max-width: 38ch;
+    }
+}
+
+/* Live contact strip replaces the raster contact band on desktop and adds it on mobile. */
+
+.zeta-contact-strip {
+    background: #fff;
+    border-top: 1px solid #dce8ea;
+    color: #52646a;
+    font: 400 clamp(13px,1vw,18px)/1.4 Arial,sans-serif;
+    position: relative;
+    width: 100%;
+}
+
+.zeta-contact-strip-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    width: 66%;
+    max-width: 1440px;
+    min-height: clamp(54px,3.5vw,72px);
+    margin: 0 auto;
+    padding: 12px 0;
+}
+
+.zeta-contact-item {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: inherit;
+    text-decoration: none;
+    min-width: 0;
+}
+
+.zeta-contact-item img {
+    display: block;
+    width: clamp(22px,1.65vw,32px);
+    height: clamp(22px,1.65vw,32px);
+    object-fit: contain;
+    flex: none;
+}
+
+.zeta-contact-item strong {
+    color: #102d39;
+    font-weight: 500;
+}
+
+.zeta-contact-item span {
+    overflow-wrap: anywhere;
+}
+
+a.zeta-contact-item:hover strong {
+    color: #4e7e88;
+    text-decoration: underline;
+}
+
+a.zeta-contact-item:focus-visible {
+    outline: 2px solid #4e7e88;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+@media(min-width:1001px) and (max-width:1400px) {
+    .zeta-contact-strip-inner {
+        width: 82%;
+    }
+}
+
+@media(max-width:1000px) {
+    .zeta-contact-strip-inner {
+        width: calc(100% - 40px);
+        max-width: 720px;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 24px;
+        padding: 16px 0;
+    }
+    .zeta-contact-strip {
+        font-size: 14px;
+    }
+}
+
+@media(max-width:620px) {
+    .zeta-contact-strip-inner {
+        display: grid;
+        grid-template-columns: minmax(0,max-content);
+        justify-content: start;
+        gap: 12px;
+        width: calc(100% - 40px);
+    }
+    .zeta-contact-item img {
+        width: 24px;
+        height: 24px;
+    }
+}

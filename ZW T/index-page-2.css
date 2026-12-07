@@ -1,0 +1,102 @@
+/* Editable homepage service heading, aligned with the existing service grid. */
+
+.home-service-heading {
+    position: absolute;
+    left: 388px;
+    top: 1120px;
+    width: 1144px;
+    height: 106px;
+    display: grid;
+    grid-template-columns: minmax(0,700px) minmax(0,400px);
+    gap: 44px;
+    align-items: center;
+    background: url("assets/home-service-heading-bg.png") repeat-y;
+    color: #102d39;
+}
+
+.home-service-heading h2 {
+    font-size: 44px;
+    font-weight: 700;
+    letter-spacing: -1.3px;
+    line-height: 1.08;
+    margin: 0;
+}
+
+.home-service-heading p {
+    font-size: 19px;
+    line-height: 1.35;
+    color: #506e7b;
+    margin: 0;
+}
+
+/* Featured work: tall outer cards and two stacked centre cards. */
+.home-work-grid {
+    position: absolute;
+    left: 368px;
+    top: 2278px;
+    width: 1144px;
+    height: 540px;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    z-index: 2;
+}
+.home-work-card {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    border-radius: 28px;
+    isolation: isolate;
+    color: #fff;
+    text-decoration: none;
+    padding: 24px;
+    background: #102d39;
+}
+.home-work-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .35s ease; }
+.home-work-card::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, #071e29e8, #071e2920 75%); z-index: -1; }
+.home-work-card strong { font-size: 24px; line-height: 1.2; }
+.home-work-card:hover img { transform: scale(1.04); }
+.home-work-card:focus-visible { outline: 3px solid #73d5e0; outline-offset: 3px; }
+.home-work-grid .work-card-1 { grid-area: 1 / 1 / 3 / 2; }
+.home-work-grid .work-card-2 { grid-area: 1 / 2 / 2 / 3; }
+.home-work-grid .work-card-3 { grid-area: 2 / 2 / 3 / 3; }
+.home-work-grid .work-card-4 { grid-area: 1 / 3 / 3 / 4; }
+@media (max-width: 700px) {
+    .home-work-mobile { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; margin: 16px 0; }
+    .home-work-mobile .home-work-card { min-height: 170px; padding: 14px; border-radius: 16px; }
+    .home-work-mobile .home-work-card strong { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .home-work-card img { transition: none; } }
+.home-work-grid::before { content: ''; position: absolute; inset: -4px; background: #103342 url('assets/home-work-pattern.webp') repeat-x center; z-index: -1; }
+
+/* Featured project information: reveal without changing the grid. */
+.home-work-card .work-info { position:absolute; inset:0; padding:24px; display:flex; flex-direction:column; justify-content:center; background:rgba(8,35,46,.96); transform:translateY(101%); transition:transform .32s ease; overflow:auto; }
+.home-work-card .work-info strong { display:block; margin-bottom:12px; }
+.home-work-card .work-info ul { margin:0; padding-left:20px; font-size:17px; line-height:1.45; }
+.home-work-card .work-info li { margin:3px 0; }
+.home-work-card.work-card-3 .work-info ul { columns:2; column-gap:20px; font-size:15px; }
+.home-work-card.work-card-3 .work-info li { break-inside:avoid; }
+.home-work-card.is-open .work-info, .home-work-card:focus-visible .work-info { transform:translateY(0); }
+@media (hover:hover) and (pointer:fine) { .home-work-card:hover .work-info { transform:translateY(0); } }
+@media (max-width:700px) { .home-work-mobile { grid-template-columns:1fr; } .home-work-mobile .home-work-card { min-height:250px; } .home-work-mobile .work-info { padding:18px; } .home-work-mobile .work-info ul { font-size:15px; } }
+@media (prefers-reduced-motion:reduce) { .home-work-card .work-info { transition:none; } }
+
+.home-why-list{position:absolute;left:994px;top:3197px;width:665px;display:grid;gap:10px;z-index:3;color:#102d39}.home-why-row{display:flex;align-items:flex-start;gap:16px}.home-why-row>span{flex:0 0 44px;height:44px;border-radius:14px;background:#e3eef0;color:#407582;display:grid;place-items:center}.home-why-row svg{width:23px;height:23px}.home-why-row h3{font-size:17px;line-height:1.2;margin:0 0 4px;font-weight:700}.home-why-row p{font-size:15px;line-height:1.35;margin:0;color:#50636b}.home-contact-cta{position:absolute;left:388px;top:3598px;width:1144px;height:335px;border-radius:44px;overflow:hidden;background:linear-gradient(120deg,#537f89,#2c596a);color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;z-index:3;text-align:center;padding:35px}.home-contact-cta:before{content:'';position:absolute;right:-60px;top:-105px;width:310px;height:350px;border-radius:50%;background:#ffffff25;pointer-events:none}.home-contact-cta h2{font-size:48px;letter-spacing:-1.5px;line-height:1.1;margin:0;position:relative}.home-contact-cta p{font-size:19px;margin:0;position:relative}.home-contact-cta a{background:#09232f;color:white;border-radius:40px;padding:19px 31px;font-weight:700;text-decoration:none;position:relative;margin-top:12px}.z-why-list{display:grid;gap:18px;margin-top:20px}.z-why-list .home-why-row p{font-size:15px}
+
+.home-work-card.work-card-4 .work-info { justify-content:flex-start; }
+.home-work-card.work-card-4 .work-info ul { font-size:15px; line-height:1.4; }
+.home-work-card.work-card-4 .work-info li { margin:6px 0; }
+
+/* Ar-Rahnu card: compact the list so it fits without a scrollbar. */
+.home-work-card.work-card-2 .work-info { padding:20px 24px; }
+.home-work-card.work-card-2 .work-info strong { margin-bottom:8px; }
+.home-work-card.work-card-2 .work-info ul { font-size:15px; line-height:1.35; }
+.home-work-card.work-card-2 .work-info li { margin:2px 0; }
+/* Hide scrollbars on all reveal panels (content stays reachable if it ever overflows). */
+.home-work-card .work-info { scrollbar-width:none; -ms-overflow-style:none; }
+.home-work-card .work-info::-webkit-scrollbar { display:none; width:0; height:0; }
+
+/* E-PBT card: portrait artwork with council logos, keep them centred. */
+.home-work-card.work-card-1 img { object-position: center; }

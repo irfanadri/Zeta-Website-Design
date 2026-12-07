@@ -1,0 +1,125 @@
+.entity-card {
+    box-sizing: border-box;
+    background: linear-gradient(125deg,#0b2835,#123d49);
+    color: #b9d0d8;
+    border-radius: 25px;
+    padding: 25px 28px;
+    position: relative;
+    overflow: hidden;
+    font: 16px/1.4 Arial,sans-serif;
+    box-shadow: 0 8px 20px #0b28351a;
+}
+
+.entity-desktop {
+    position: absolute;
+    left: 1044px;
+    top: 620px;
+    width: 488px;
+    height: 226px;
+    z-index: 5;
+}
+
+.entity-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    letter-spacing: .5px;
+}
+
+.entity-top img {
+    width: 47px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.entity-card h2 {
+    color: white;
+    font-size: 21px;
+    line-height: 1.2;
+    margin: 8px 0;
+}
+
+.entity-rule {
+    height: 1px;
+    background: #ffffff35;
+    margin: 10px 0;
+}
+
+.entity-line {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 5px 0;
+}
+
+.entity-line>span {
+    width: 45px;
+    font-size: 14px;
+}
+
+.entity-card .copy-phone,.entity-card a {
+    font: 700 16px/1.4 Arial,sans-serif;
+    color: #fff;
+    background: none;
+    border: 0;
+    padding: 0;
+    text-decoration: none;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+.entity-card a:hover,.entity-card button:hover {
+    text-decoration: underline;
+}
+
+.entity-card p {
+    margin: 10px 0 0;
+    font-size: 13px;
+}
+
+.copy-status {
+    position: absolute;
+    right: 20px;
+    bottom: 10px;
+    font-size: 12px;
+    color: #aefbef;
+}
+
+.entity-card :focus-visible {
+    outline: 2px solid #aefbef;
+    outline-offset: 3px;
+}
+
+@media(max-width:1000px) {
+    .entity-card {
+        padding: 22px;
+        margin: 16px 0;
+    }
+    .entity-card h2 {
+        font-size: 19px;
+    }
+    .entity-card .entity-line {
+        flex-wrap: wrap;
+    }
+    .entity-card .copy-phone,.entity-card a {
+        font-size: 15px;
+    }
+    .entity-desktop {
+        display: none;
+    }
+}
+
+.entity-line > .entity-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    flex: 0 0 20px;
+    filter: brightness(0) invert(1);
+    opacity: .85;
+}
+.entity-line > .entity-hours-value {
+    width: auto;
+    font-size: 13px;
+}
+.entity-hours { margin-top: 8px; }

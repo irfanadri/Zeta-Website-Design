@@ -1,0 +1,5 @@
+@media(min-width:701px) {
+    #frame {
+        overflow: clip;
+    }
+}

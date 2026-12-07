@@ -1,0 +1,201 @@
+/* Join Us job-portal boxes. Uses the site palette: #102d39 ink, #427887 teal, #00b5c9 accent. */
+.careers {
+    font-family: Arial,sans-serif;
+    color: #102d39;
+}
+
+.careers-desktop {
+    position: absolute;
+    left: 388px;
+    top: 650px;
+    width: 1144px;
+}
+
+.careers-eyebrow {
+    margin: 0 0 14px;
+    font-size: 16px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: #427887;
+    font-weight: bold;
+}
+
+.careers-title {
+    margin: 0 0 22px;
+    font-size: 58px;
+    line-height: 1.08;
+    letter-spacing: -1.5px;
+    font-weight: 750;
+}
+
+.careers-title em {
+    font-style: normal;
+    color: #427887;
+}
+
+.careers-channels {
+    margin: 0 0 40px;
+    max-width: 980px;
+    font-size: 20px;
+    line-height: 1.6;
+    color: #526f7d;
+}
+
+.portal-grid {
+    display: grid;
+    grid-template-columns: repeat(3,minmax(0,1fr));
+    gap: 28px;
+}
+
+.portal-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    min-height: 230px;
+    padding: 28px 20px;
+    border-radius: 22px;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    background-color: var(--portal);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240' fill='none' stroke='white' stroke-opacity='.16' stroke-width='1.4'%3E%3Cpath d='M-10 40c40-30 80 20 120-8s70-30 140 6'/%3E%3Cpath d='M-10 62c40-30 80 20 120-8s70-30 140 6'/%3E%3Cpath d='M-10 84c40-30 80 20 120-8s70-30 140 6'/%3E%3Cpath d='M-10 120c50 30 90-20 130 6s80 24 130-10'/%3E%3Cpath d='M-10 142c50 30 90-20 130 6s80 24 130-10'/%3E%3Cpath d='M-10 164c50 30 90-20 130 6s80 24 130-10'/%3E%3Cpath d='M-10 200c30-20 70 14 110-4s90-14 140 8'/%3E%3Cpath d='M-10 222c30-20 70 14 110-4s90-14 140 8'/%3E%3C/svg%3E");
+    background-size: 240px 240px;
+    box-shadow: 0 14px 30px #123b4926;
+    transition: transform 200ms ease,box-shadow 200ms ease;
+}
+
+.portal-1 { --portal: #245968; }
+.portal-2 { --portal: #427887; }
+.portal-3 { --portal: #0b8aa0; }
+
+.portal-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 22px 38px #123b4938;
+}
+
+.portal-card:focus-visible {
+    outline: 3px solid #00b8d1;
+    outline-offset: 4px;
+}
+
+.portal-logo {
+    display: grid;
+    place-items: center;
+    width: 88px;
+    height: 88px;
+    padding: 0;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 6px 16px #0b232d2e;
+}
+
+.portal-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.portal-logo svg {
+    width: 62%;
+    height: 62%;
+}
+
+.portal-icon {
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 88px;
+}
+
+.portal-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.portal-card strong {
+    font-size: 24px;
+    letter-spacing: -.01em;
+}
+
+.portal-card small {
+    font-size: 15px;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+    opacity: .85;
+}
+
+@media(max-width:1000px) {
+    .careers-eyebrow {
+        font-size: 13px;
+    }
+    .careers-title {
+        font-size: clamp(32px,9vw,46px);
+        margin-bottom: 16px;
+    }
+    .careers-channels {
+        font-size: 17px;
+        margin-bottom: 28px;
+    }
+    .portal-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .portal-card {
+        min-height: 170px;
+        padding: 22px 16px;
+    }
+    .portal-icon {
+        width: 52px;
+        height: 88px;
+    }
+    .portal-card strong {
+        font-size: 21px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .portal-card {
+        transition: none;
+    }
+    .portal-card:hover {
+        transform: none;
+    }
+}
+
+/* Soft pale-cyan backdrop: large circle edge, faint tiles and a gentle gradient. */
+.careers-desktop::before {
+    content: "";
+    position: absolute;
+    inset: -190px -388px -110px -388px;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 0% 62%,rgba(0,181,201,.10) 0,rgba(0,181,201,.07) 560px,transparent 561px),
+        radial-gradient(circle at 100% 0%,rgba(0,181,201,.07) 0,rgba(0,181,201,.05) 340px,transparent 341px),
+        conic-gradient(rgba(0,181,201,.018) 25%,transparent 0 50%,rgba(0,181,201,.018) 0 75%,transparent 0) 0 0/360px 360px,
+        linear-gradient(135deg,#f3f6f8,#e8f6fa);
+}
+
+.careers-desktop {
+    isolation: isolate;
+}
+
+.join-page .z-section[aria-label="Find jobs at Zeta"] {
+    background:
+        radial-gradient(circle at 0% 70%,rgba(0,181,201,.10) 0,rgba(0,181,201,.07) 230px,transparent 231px),
+        radial-gradient(circle at 100% 0%,rgba(0,181,201,.07) 0,rgba(0,181,201,.05) 140px,transparent 141px),
+        conic-gradient(rgba(0,181,201,.018) 25%,transparent 0 50%,rgba(0,181,201,.018) 0 75%,transparent 0) 0 0/160px 160px,
+        linear-gradient(135deg,#f3f6f8,#e8f6fa);
+}
+
+.careers-channels { margin-bottom: 22px; }
+.careers-positions { margin: 0 0 32px; }
+.careers-positions h3 { font-size: 24px; margin: 0 0 12px; }
+.positions-list { display: flex; flex-wrap: wrap; gap: 12px 36px; margin: 0; padding-left: 22px; font-size: 19px; line-height: 1.5; }
+.positions-list li::marker { color: #427887; }
+@media(max-width:1000px) { .careers-positions h3 { font-size: 21px; } .positions-list { flex-direction: column; gap: 6px; font-size: 17px; } }

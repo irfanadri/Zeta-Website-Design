@@ -1,0 +1,72 @@
+/* Keep the native file picker centered inside its existing artwork-aligned field. */
+
+.field[type="file"][name="RFP attachment"] {
+    box-sizing: border-box;
+    padding: 7px 12px;
+    line-height: 39px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font-size: 16px;
+}
+
+.field[type="file"][name="RFP attachment"]::file-selector-button {
+    box-sizing: border-box;
+    height: 39px;
+    line-height: 19px;
+    padding: 10px 18px;
+    margin: 0 12px 0 0;
+    vertical-align: top;
+    font: inherit;
+    line-height: 19px;
+    border-radius: 22px;
+}
+
+.field[type="file"][name="RFP attachment"]::file-selector-button:hover {
+    background: #326675;
+}
+
+/* Contact card controls: clean, live buttons with unclipped shadows. */
+
+.contact-action.hot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 32px;
+    background: #427483;
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 600;
+    z-index: 4;
+}
+
+.contact-action.hot.email {
+    background: #0a232f;
+}
+
+.contact-action.hot:hover {
+    filter: brightness(1.10);
+}
+
+.contact-map-link.hot {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    background: transparent;
+    color: #173743;
+    font: 14px Arial,sans-serif;
+    text-decoration: none;
+}
+
+.contact-map-link.hot:hover {
+    text-decoration: underline;
+    background: #f1f7f8;
+}
+
+@media (max-width: 900px) {
+    #z-mobile .z-map {
+        height: 340px;
+    }
+}

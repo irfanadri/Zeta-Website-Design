@@ -1,0 +1,15 @@
+.product-stage .client-cloud span {
+    animation: none !important;
+    max-width: 76%;
+    overflow-wrap: break-word;
+    will-change: transform,opacity;
+}
+
+.product-stage .client-cloud span:focus {
+    outline: 2px solid #427887;
+    outline-offset: 3px;
+}
+
+.product-stage .client-cloud span:hover {
+    color: #123b49;
+}

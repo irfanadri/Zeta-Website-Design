@@ -1,0 +1,96 @@
+.company-top,.company-bottom {
+    position: absolute;
+    left: 0;
+    width: 1920px;
+    pointer-events: none;
+}
+
+.company-top {
+    top: 0;
+}
+
+.client-list {
+    position: absolute;
+    top: 2335px;
+    left: 389px;
+    width: 1142px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 5px 0 24px;
+}
+
+.client-list details {
+    background: #fff;
+    border: 1px solid #d5e4e9;
+    border-radius: 26px;
+    padding: 28px;
+}
+
+.client-list summary {
+    cursor: pointer;
+    list-style: none;
+    font-size: 24px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.client-list summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Match Project Portfolio dropdown chevrons. */
+
+.client-list details > summary::after {
+    content: "";
+    box-sizing: border-box;
+    flex: 0 0 10px;
+    width: 10px;
+    height: 10px;
+    margin-left: auto;
+    margin-right: 5px;
+    border-right: 2px solid #427887;
+    border-bottom: 2px solid #427887;
+    transform: rotate(45deg);
+    transition: transform .2s ease;
+}
+
+.client-list details[open] > summary::after {
+    transform: rotate(225deg);
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .client-list details > summary::after {
+        transition: none;
+    }
+}
+
+.client-list small {
+    background: #e3eef1;
+    color: #356777;
+    border-radius: 30px;
+    padding: 6px 15px;
+    font-size: 15px;
+}
+
+.client-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.client-chips span {
+    border: 1px solid #d5e4e9;
+    border-radius: 40px;
+    padding: 12px 20px;
+    font-size: 17px;
+    font-weight: 500;
+    color: #102d39;
+}
+
+.client-list details:not([open]) .client-chips {
+    display: none;
+}

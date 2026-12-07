@@ -1,0 +1,10 @@
+@media(min-width:701px) {
+    .join-page #frame {
+        overflow: clip;
+    }
+}
+
+/* The page artwork is replaced by live content on a plain site-colour background. */
+.join-page #design {
+    background: #f2f7f8;
+}

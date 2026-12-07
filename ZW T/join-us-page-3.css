@@ -1,0 +1,19 @@
+/* Keep the Join Us headline on one line without changing other pages. */
+
+.join-page .sharp-join-us .sharp-copy {
+    width: 1120px;
+}
+
+.join-page .sharp-join-us .sharp-copy h1 {
+    max-width: none;
+    white-space: nowrap;
+}
+
+@media(max-width:1000px) {
+    .join-page #z-mobile .z-hero h1 {
+        max-width: none;
+        white-space: nowrap;
+        font-size: clamp(18px,6vw,50px);
+        letter-spacing: -.025em;
+    }
+}

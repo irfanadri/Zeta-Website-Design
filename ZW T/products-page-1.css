@@ -1,0 +1,58 @@
+.client-cloud {
+    position: absolute;
+    left: 980px;
+    width: 540px;
+    height: 385px;
+    background: #fff;
+    overflow: hidden;
+    z-index: 2;
+}
+
+.client-cloud span {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: max-content;
+    max-width: 510px;
+    text-align: center;
+    line-height: 1.15;
+    font-weight: 500;
+    color: #497482;
+    animation: cloud-float 3.2s ease-in-out infinite;
+    animation-delay: var(--delay);
+    transform: translate(calc(-50% + var(--x)),calc(-50% + var(--y)));
+    font-size: var(--size);
+    opacity: var(--opacity);
+}
+
+.client-cloud:hover span,.client-cloud:focus-within span {
+    animation-play-state: paused;
+}
+
+.client-cloud span:hover,.client-cloud span:focus {
+    opacity: 1;
+    color: #123b49;
+    z-index: 3;
+    outline: none;
+}
+
+@keyframes cloud-float {
+    0%,100% {
+        transform: translate(calc(-50% + var(--x)),calc(-50% + var(--y))) scale(.96);
+    }
+    25% {
+        transform: translate(calc(-50% + var(--x) + var(--dx)),calc(-50% + var(--y) + var(--dy))) scale(1.05);
+    }
+    50% {
+        transform: translate(calc(-50% + var(--x)),calc(-50% + var(--y) + var(--dy) * .5)) scale(1);
+    }
+    75% {
+        transform: translate(calc(-50% + var(--x) - var(--dx)),calc(-50% + var(--y) - var(--dy) * .5)) scale(1.03);
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    .client-cloud span {
+        animation: none;
+    }
+}
