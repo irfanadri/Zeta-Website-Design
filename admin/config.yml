@@ -1,4 +1,3 @@
-
 backend:
   name: turbo-github
   turbo_site_id: 176b509e-72db-49bc-9bc5-68648424b4a9
@@ -9,15 +8,15 @@ public_folder: "/assets/uploads"
 collections:
   - name: "careers"
     label: "Available Positions"
-    folder: "careers"
-    create: true
-    extension: "yml"
-    format: "yaml"
-    slug: "{{slug}}"
-    fields:
-      - label: "Position"
-        name: "title"
-        widget: "string"
-      - label: "Description"
-        name: "description"
-        widget: "text"
+    files:
+      - name: "positions"
+        label: "Available Positions"
+        file: "careers/positions.json"
+        fields:
+          - label: "Positions"
+            name: "positions"
+            widget: "list"
+            field:
+              label: "Position"
+              name: "position"
+              widget: "string"
