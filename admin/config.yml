@@ -20,3 +20,38 @@ collections:
               label: "Position"
               name: "position"
               widget: "string"
+
+  - name: "projects"
+    label: "Projects"
+    files:
+      - name: "project-list"
+        label: "Projects"
+        file: "projects/projects.json"
+        fields:
+          - label: "Projects"
+            name: "projects"
+            widget: "list"
+            fields:
+              - { label: "ID", name: "id", widget: "string" }
+              - { label: "Title", name: "title", widget: "string" }
+              - { label: "Client", name: "client", widget: "string" }
+              - label: "Category"
+                name: "category"
+                widget: "select"
+                options:
+                  - "Software Development"
+                  - "Maintenance"
+                  - "Integration and Data Migration"
+              - { label: "Overview", name: "overview", widget: "text" }
+              - label: "Functions"
+                name: "functions"
+                widget: "list"
+                field: { label: "Function", name: "function", widget: "string" }
+              - { label: "Scope", name: "scope", widget: "text" }
+              - { label: "Image", name: "image", widget: "image" }
+              - label: "Image type"
+                name: "kind"
+                widget: "select"
+                options:
+                  - "screenshot"
+                  - "logo"
